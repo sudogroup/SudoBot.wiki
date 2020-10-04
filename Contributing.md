@@ -1,4 +1,4 @@
-# How to develop
+# How to Contribute to the Project
 
 ## Make an issue
 ### Issue Description:
@@ -12,7 +12,8 @@
 * **Asignees**: set to yourself if you are going to work on, or leave it empty.
 * **Labels**: set to any relatable label to the issue.
 * **Projects**: set to current project work if the feature is related to it.
-## Create a branch
+## When you are ready to work on the issue
+* On the issue page, set **Project** to *In progress* to let others know that you are working on it.
 * In your local machine, after you pulled the `main` branch, run the following:
 ```
 git checkout -b [branch-name]
@@ -29,7 +30,7 @@ On the browser, make a pull request with the following settings:
 * **Projects**: set to current project work if the feature is related to it.
 * **Linked issues**: link the main issue that you created for this pull request.
 
-## Let Others Reviews
+## Let Others Reviews Your Work
 Notify the team about the pull request and ask for someone to review it.
 
 ## Done!
