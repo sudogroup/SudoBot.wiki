@@ -35,7 +35,7 @@ On the browser, make a pull request with the following settings:
 * **Projects**: set to current project work if the feature is related to it.
 * **Linked issues**: link the main issue that you created for this pull request.
 
-## 4. Let Others Reviews Your Work
+## 4. Let Others Review Your Work
 Notify the team about the pull request and ask for someone to review it.
 
 ## 5. Done!
